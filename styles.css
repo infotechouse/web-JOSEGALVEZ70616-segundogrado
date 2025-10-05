@@ -1,0 +1,231 @@
+/* Importar fuente */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+:root {
+    --primary-color: #007bff; /* Azul moderno */
+    --secondary-color: #28a745; /* Verde éxito */
+    --error-color: #dc3545; /* Rojo error */
+    --text-glass-light: rgba(255, 255, 255, 0.95);
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    /* Fondo con gradiente animado avanzado */
+    background: linear-gradient(-45deg, #1d2b64, #f8cdda, #9b59b6, #3498db);
+    background-size: 400% 400%;
+    animation: gradientBG 20s ease infinite;
+    padding: 20px; /* Espacio para móvil */
+}
+
+@keyframes gradientBG {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* --- Contenedor de Login (Efecto Glassmorphism y Animaciones) --- */
+#login-container {
+    padding: 40px;
+    width: 90%;
+    max-width: 420px;
+    border-radius: 18px;
+    
+    /* Propiedades Glassmorphism */
+    background: rgba(255, 255, 255, 0.15); 
+    box-shadow: 0 15px 50px 0 rgba(0, 0, 0, 0.4); /* Sombra más fuerte */
+    backdrop-filter: blur(15px); /* Efecto blur más intenso */
+    -webkit-backdrop-filter: blur(15px);
+    border: 1px solid rgba(255, 255, 255, 0.35);
+    
+    transition: all 0.5s ease-in-out;
+    animation: fadeIn 1s cubic-bezier(0.25, 0.46, 0.45, 0.94) both; /* Animación profesional */
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+#login-form h2 {
+    text-align: center;
+    color: var(--text-glass-light);
+    font-weight: 700;
+    margin-bottom: 30px;
+    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.2);
+}
+
+/* --- Estilo Avanzado de Inputs (Floating Label) --- */
+.input-group {
+    position: relative;
+    margin-bottom: 35px;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 10px 0;
+    background: transparent;
+    border: none;
+    border-bottom: 2px solid rgba(255, 255, 255, 0.6);
+    color: var(--text-glass-light);
+    font-size: 1.05em;
+    transition: all 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+.input-group input:focus {
+    outline: none;
+    border-bottom: 3px solid var(--primary-color);
+}
+
+.input-group label {
+    position: absolute;
+    top: 10px;
+    left: 0;
+    color: rgba(255, 255, 255, 0.8);
+    pointer-events: none;
+    transition: all 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+/* Efecto Floating Label */
+.input-group input:focus + label,
+.input-group input:not(:placeholder-shown) + label {
+    top: -18px;
+    font-size: 0.75em;
+    color: var(--primary-color);
+    font-weight: 600;
+}
+
+/* --- Botón de Ingreso con Efecto Hover 3D --- */
+#login-form button {
+    width: 100%;
+    padding: 14px;
+    background-color: var(--primary-color);
+    color: white;
+    border: none;
+    border-radius: 50px; 
+    cursor: pointer;
+    font-size: 1.1em;
+    font-weight: 700;
+    margin-top: 35px;
+    box-shadow: 0 4px 15px rgba(0, 123, 255, 0.4);
+    transition: all 0.3s ease;
+}
+
+#login-form button:hover {
+    background-color: #0056b3; 
+    transform: translateY(-5px); /* Deslizamiento 3D más pronunciado */
+    box-shadow: 0 10px 20px rgba(0, 123, 255, 0.6);
+}
+
+.error {
+    color: var(--error-color);
+    text-align: center;
+    margin-top: 15px;
+    min-height: 20px;
+    font-weight: 600;
+    background: var(--text-glass-light);
+    padding: 8px;
+    border-radius: 8px;
+    opacity: 0; 
+    transition: opacity 0.5s;
+    border: 1px solid var(--error-color);
+}
+
+#info-text {
+    text-align: center;
+    margin-top: 25px;
+    font-size: 0.8em;
+    color: rgba(255, 255, 255, 0.75);
+    padding: 0 10px;
+}
+
+/* --- Contenedor de Documento (Vista Post-Login) --- */
+#image-display {
+    text-align: center;
+    padding: 40px;
+    width: 95%; 
+    max-width: 900px;
+    background: white;
+    box-shadow: 0 0 40px rgba(0,0,0,0.3); /* Sombra más suave y extendida */
+    border-radius: 12px;
+    animation: slideIn 1s ease-out forwards;
+}
+
+@keyframes slideIn {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.welcome-text {
+    color: #333;
+    font-weight: 700;
+    margin-bottom: 30px;
+    font-size: 1.8em;
+}
+
+/* Marco que simula la proporción A4 */
+.a4-frame {
+    width: 100%;
+    max-width: 600px; 
+    margin: 0 auto 30px;
+    aspect-ratio: 210 / 297; 
+    border: 5px solid #eee; /* Borde más grueso para simular marco */
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2); /* Sombra 3D */
+    overflow: hidden;
+    background-color: #f9f9f9;
+}
+
+/* Estilos para la IMAGEN */
+.a4-responsive-image {
+    width: 100%;
+    height: 100%;
+    object-fit: contain; 
+}
+
+
+#logout-button {
+    padding: 12px 35px;
+    background-color: var(--error-color);
+    color: white;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    font-weight: 700;
+    transition: all 0.3s ease;
+}
+
+#logout-button:hover {
+    background-color: #c82333;
+    transform: scale(1.05); /* Pequeña escala al hacer hover */
+}
+
+.hidden {
+    display: none !important; 
+}
+
+/* --- Responsividad Avanzada (Móvil) --- */
+@media (max-width: 600px) {
+    #login-container {
+        padding: 30px 20px;
+        margin: 10px;
+        max-width: 100%;
+        box-shadow: none; /* Mejor en móvil sin sombra pesada */
+    }
+    
+    body {
+        /* Centrar mejor en pantallas pequeñas */
+        align-items: flex-start;
+        padding-top: 50px;
+    }
+
+    #image-display {
+        padding: 20px;
+    }
+}
