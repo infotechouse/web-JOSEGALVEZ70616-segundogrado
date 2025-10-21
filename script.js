@@ -4,33 +4,35 @@
 // NOTA IMPORTANTE: Asegúrate de que tus 26 imágenes estén en la carpeta 
 // 'images/' y que la extensión (.jpg, .png, etc.) coincida.
 const userConfigs = [
-    { user: 'GUADALUPE MAYRA AMBROCIO CRISPIN', pass: '81697319', imagePath: 'images/guadalupe_doc.jpg' }, 
-    { user: 'LIZETH MILAGROS APAZA TORRES', pass: '78829112', imagePath: 'images/lizeth_doc.jpg' },
-    { user: 'DAYANA CALSIN QUISPE', pass: '78611623', imagePath: 'images/dayana_doc.jpg' },
-    { user: 'DENNYS DAVID CARRIZALES CONDORI', pass: '80938820', imagePath: 'images/dennys_doc.jpg' },
-    { user: 'HANS CELEB CCALLO MOYA', pass: '78861696', imagePath: 'images/hans_doc.jpg' },
-    { user: 'ALISON ALEJANDRA COILA TICONA', pass: '91548937', imagePath: 'images/alison_doc.jpg' },
-    { user: 'XIOMY NATHANIEL COILA TICONA', pass: '91546891', imagePath: 'images/xiomy_doc.jpg' },
-    { user: 'LEOMAR XAVI CONDORI ARIVILCA', pass: '78928058', imagePath: 'images/leomarxavi_doc.jpg' },
-    { user: 'THIAGO SEBASTIAN CONDORI CHOQUE', pass: '78974768', imagePath: 'images/thiago_doc.jpg' },
-    { user: 'FRAN ANTONI HUAYTA LUQUE', pass: '78795894', imagePath: 'images/franantony_doc.jpg' },
-    { user: 'NEYMAR BRIAN PINEDA SUCATICONA', pass: '78908686', imagePath: 'images/neymar_doc.jpg' },
-    { user: 'XAVI ALONSO QUISPE AGUILAR', pass: '79118233', imagePath: 'images/xavialonso_doc.jpg' },
-    { user: 'JHOSEMIR NEYMAR QUISPE CONDORI', pass: '78884627', imagePath: 'images/jhosemir_doc.jpg' }, 
-    { user: 'CRISTHIAN MAYCOL QUISPE QUISPE', pass: '78711706', imagePath: 'images/cristhian_doc.jpg' },
-    { user: 'ROYER JOSUE QUISPE QUISPE', pass: '78904496', imagePath: 'images/royer_doc.jpg' },
-    { user: 'ABDUL LEONIDAS SALCEDO PAMPA', pass: '78677218', imagePath: 'images/abdul_doc.jpg' },
-    { user: 'JUNIOR EDELMAN SANCHES ALVAREZ', pass: '80764954', imagePath: 'images/junior_doc.jpg' },
-    { user: 'SEBASTIAN FROILAN SUCARI MAMANI', pass: '78664675', imagePath: 'images/sebastian_doc.jpg' },
-    { user: 'YASMIN VANESA SUXSO APAZA', pass: '78559074', imagePath: 'images/yasmin_doc.jpg' },
-    { user: 'YANELI RUTH TAWAN MAMANI', pass: '78699548', imagePath: 'images/yaneli_doc.jpg' },
-    { user: 'HANNA AVRIL TORRES MAYHUA', pass: '81607414', imagePath: 'images/hanna_doc.jpg' },
-    { user: 'EDWARD DANIEL VILCA APAZA', pass: '78691852', imagePath: 'images/edward_doc.jpg' },
-    { user: 'GREIS NATHALY VILCA GUTIERREZ', pass: '78607905', imagePath: 'images/greis_doc.jpg' },
-    { user: 'ANTHONY JESUS YANA QUENAYA', pass: '78871382', imagePath: 'images/anthonyjesus_doc.jpg' },
-    { user: 'LILIANA JAZMIN YANARICO YUCRA', pass: '78806394', imagePath: 'images/liliana_doc.jpg' },
+    { user: 'YORDI ALEJANDRO AGUILAR MAMANI', pass: '90629322', imagePath: 'images/YORDI_doc.jpg' },  
+    { user: 'JESSICA HELIF THATIANA CACERES CHURA', pass: '90338132', imagePath: 'images/YESSICA HELIF_doc.jpg' },
+    { user: 'KORINA RUTH CALLATA ZAPANA', pass: '90163344', imagePath: 'images/KORINA RUTH_doc.jpg' },
+    { user: 'KHALESSI THAISA CARRIZALES CONDORI', pass: '90590510', imagePath: 'images/KHALESSI_doc.jpg' },
+    { user: 'SHEIR WILIAMS CHOQUE COPAJA', pass: '90358901', imagePath: 'images/SHEIR_doc.jpg' },
+    { user: 'ALEX JOSHUA CHURATA QUISPE', pass: '79936833', imagePath: 'images/DYLAN_doc.jpg' },
+    { user: 'JHEANPIERO RULFFO CONDORI CHOQUE', pass: '90268511', imagePath: 'images/JHEANPIERO_doc.jpg' }, 
+    { user: 'BRIDNEY EMELY CUTIMBO APAZA', pass: '90336550', imagePath: 'images/BRITNEY_doc.jpg' },
+    { user: 'VICTOR AMIR REINON CUYA BARDALES', pass: '90433427', imagePath: 'images/VICTOR AMIR_doc.jpg' },
+    { user: 'IVONNE PARIS HUANCA FLORES', pass: '90505083', imagePath: 'images/IVONNE_doc.jpg' },
+    { user: 'KATINA ITZEL VIVIANA LEONARDO VARGAS', pass: '90459437', imagePath: 'images/KATINA_doc.jpg' }, 
+    { user: 'YESSICA NOEMI MASCO SANTI', pass: '90639478', imagePath: 'images/YESICA NOEMI_doc.jpg' }, 
+    { user: 'SOFIA DE LOS ANGELES MIRANDA MAMANI', pass: '90541965', imagePath: 'images/SOFIA DELOS ANGELES_doc.jpg' }, 
+    { user: 'ROSANGELA PEÑALOZA VILCA', pass: '90342039', imagePath: 'images/ROSANGELA_doc.jpg' },
+    { user: 'DANIEL BRAYAN QUISPE APAZA', pass: '90272944', imagePath: 'images/RUTH_doc.jpg' },
+    { user: 'PAOLO DELMAR QUISPE CHURATA', pass: '90413678', imagePath: 'images/PAOLO_doc.jpg' },
+    { user: 'MARCOS FABIAN QUISPE JUSTO', pass: '90531450', imagePath: 'images/MARCOS_doc.jpg' },
+    { user: 'NOEMI SONIA QUISPE SANCHES', pass: '90457370', imagePath: 'images/NOEMI SONIA_doc.jpg' },
+    { user: 'MAGDALENA SANCHES ALVAREZ', pass: '90537266', imagePath: 'images/MAGDALENA_doc.jpg' },
+    { user: '', pass: '79975545', imagePath: 'images/ANDREA_doc.jpg' },
+    { user: '', pass: '90156245', imagePath: 'images/VALENTINA_doc.jpg' },
+    { user: '', pass: '79993750', imagePath: 'images/KIARA_doc.jpg' },
+    { user: '', pass: '79872152', imagePath: 'images/VALERIA_doc.jpg' },
    
-    { user: 'KERLY SHERYT ZAPANA CALISAYA', pass: '78589230', imagePath: 'images/kerly_doc.jpg' }
+    { user: 'USER', pass: '', imagePath: 'images/anthonyjesus_doc.jpg' },
+   
+    { user: 'USER', pass: '', imagePath: 'images/liliana_doc.jpg' },
+   
+    { user: 'USER', pass: '', imagePath: 'images/kerly_doc.jpg' }
 ];
 // =================================================================
 // 2. ELEMENTOS DEL DOM (Document Object Model)
